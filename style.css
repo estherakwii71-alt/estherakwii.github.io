@@ -1,0 +1,390 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =====================
+   NAVIGATION
+===================== */
+nav {
+
+    background: #0a2540;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* =====================
+   SECTIONS & CONTAINERS
+===================== */
+.section {
+    padding: 70px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =====================
+   BACKGROUND / PROFILE
+===================== */
+#background {
+    background: linear-gradient(135deg, #0a2540, #1f3c88);
+    color: #ffffff;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    margin-bottom: 20px;
+}
+
+#background h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#background p {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* =====================
+   EDUCATION TABLE
+===================== */
+main {
+    padding: 60px 20px;
+}
+
+main h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0a2540;
+}
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+table th,
+table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background: #0a2540;
+    color: #ffffff;
+}
+
+table tr:nth-child(even) {
+    background: #f4f6f8;
+}
+
+/* =====================
+   LIFESTYLE & SKILLS
+===================== */
+#lifestyle h1 {
+    color: #0a2540;
+    margin-bottom: 15px;
+}
+
+#lifestyle h2 {
+    color: #1f3c88;
+    margin: 20px 0 10px;
+}
+
+.skills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skills li {
+    background: #0a2540;
+    color: #ffffff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+/* Vision Section */
+.vision {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    padding: 80px 20px;
+}
+
+.vision-container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+.vision h2 {
+    text-align: center;
+    color: #b71c1c;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* List styling */
+.vision ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.vision ul li {
+    font-size: 16px;
+    padding: 12px 0 12px 30px;
+    position: relative;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Custom bullet */
+.vision ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+
+/* =====================
+   ASIDE (HOBBIES & VISION)
+===================== */
+aside {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+aside h2 {
+    color: #0a2540;
+    margin-bottom: 10px;
+}
+
+aside ol {
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+.vision ul {
+    list-style: none;
+}
+
+.vision ul li {
+    padding-left: 25px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.vision ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* =====================
+   BUSINESS MODEL
+===================== */
+.business-model {
+    padding: 80px 20px;
+    background: #f4f6f8;
+}
+
+.business-model h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0a2540;
+}
+
+.model-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.model-box {
+    background: #dee3e3;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    border-top: 5px solid #2e7d32;
+}
+
+.model-box h3 {
+    color: #1f3c88;
+    margin-bottom: 15px;
+}
+
+.model-box ul {
+    list-style: none;
+}
+
+.model-box ul li {
+    padding-left: 22px;
+    margin-bottom: 8px;
+    position: relative;
+    font-size: 14px;
+}
+
+.model-box ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #2e7d32;
+}
+
+/* Revenue highlight */
+.revenue {
+    border-top-color: #b71c1c;
+}
+
+.revenue ul li::before {
+    color: #b71c1c;
+}
+
+/* Contact Info */
+.contact-info {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.contact-info a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    color: #6a11cb;
+}
+
+/* Social Links */
+.social-links a {
+    margin: 0 12px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 22px;
+    color: #fff;
+    background: #2575fc;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background: #6a11cb;
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+    outline: none;
+}
+
+form button {
+    padding: 14px;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+form button:hover {
+    background: linear-gradient(45deg, #2575fc, #6a11cb);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+/* =====================
+   FOOTER
+===================== */
+footer {
+    background: #0a2540;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
